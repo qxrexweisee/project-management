@@ -50,9 +50,11 @@
 
 ## Скриншоты
 
+На кадрах с данными аккаунта контактные сведения закрыты непрозрачными масками.
+
 - [Контекст задачи Г](screenshots/01-task-g-context.png)
 - [Статус и проект задачи Г](screenshots/01-task-g-context-2.png)
-- [Маршрут и роли](screenshots/02-route-roles.png)
+- [Маршрут, роли и все пять переходов](screenshots/02-route-roles.png)
 - [Пункт «Напоминания» в задаче Г](screenshots/03-automation-section.png)
 - [Адресат, условие, дата и канал](screenshots/04-transfer-rule.png)
 - [Сохранённое напоминание](screenshots/05-return-rule.png)

@@ -32,6 +32,8 @@ CRM-запрос: https://b24-uuekxe.bitrix24.ru/crm/deal/details/1/
 
 ## Скриншоты
 
+На кадрах с данными аккаунта контактные сведения закрыты непрозрачными масками.
+
 - [CRM-клиент](screenshots/01-crm-client.png)
 - [Клиент в списке компаний](screenshots/01-crm-client-2.png)
 - [Сделка и связанная компания](screenshots/02-crm-request.png)
